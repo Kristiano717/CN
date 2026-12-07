@@ -3,8 +3,9 @@
 ## Packet Tracer files (.pkt)
 | File | Experiment |
 |---|---|
-| 02_Switch_Router_Connectivity.pkt | 2: Switch and router configuration, wireless AP |
+| 02_Switch_Router_Connectivity.pkt | 2: Switch, router and wireless AP configuration |
 | 09_OSPF_Routing.pkt | 9: Single-area OSPFv2 |
+| 13_Subnetting.pkt | 13: Subnetting and IP addressing (Packet Tracer) |
 | 10_RIP_Routing.pkt | 10: RIPv2 |
 
 ## Documents and archives
