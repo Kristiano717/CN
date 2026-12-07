@@ -2,7 +2,7 @@ import java.net.*;
 import java.nio.charset.StandardCharsets;
 import java.util.Scanner;
 
-public class SenderSR {
+public class SR_Sender {
     static final int PORT = 3333;
     static final int TIMEOUT = 10000;
     static final int MAX_ATTEMPTS = 20;
@@ -78,7 +78,7 @@ public class SenderSR {
             System.out.println("[TIMEOUT PER FRAME] " + TIMEOUT + " ms");
 
             if (!configureReceiver(socket, r, total, window)) {
-                System.out.println("[ERROR] Start ReceiverSR first and select a mode.");
+                System.out.println("[ERROR] Start SR_Receiver first and select a mode.");
                 return;
             }
 

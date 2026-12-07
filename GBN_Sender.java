@@ -1,7 +1,7 @@
 import java.net.*;
 import java.util.Scanner;
 
-public class SenderGBN {
+public class GBN_Sender {
     static final int PORT = 3333;
     static final int TIMEOUT = 10000;
 

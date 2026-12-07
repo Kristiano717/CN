@@ -3,7 +3,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.Random;
 import java.util.Scanner;
 
-public class ReceiverSR {
+public class SR_Receiver {
     static final int PORT = 3333;
     static final Random random = new Random();
 

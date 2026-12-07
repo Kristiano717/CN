@@ -2,7 +2,7 @@ import java.net.*;
 import java.util.Random;
 import java.util.Scanner;
 
-public class ReceiverGBN {
+public class GBN_Receiver {
     static final int PORT = 3333;
     static final Random rand = new Random();
 
